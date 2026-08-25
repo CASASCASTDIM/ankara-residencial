@@ -1,11 +1,11 @@
 (function () {
-  var WHATSAPP_NUMBER = "524441334282"; // Privada Ankara — WhatsApp de ventas
-
+  var WHATSAPP_NUMBER = "524441308013"; // Privada Ankara — WhatsApp de ventas
+  
   var MESSAGES = {
-    general: "Hola, vi su sitio web y me gustaría más información de Privada Ankara.",
-    onix: "Hola, me interesa el modelo Onix de Privada Ankara. ¿Me pueden dar más información?",
-    onix3p: "Hola, me interesa el modelo Onix 3P de Privada Ankara. ¿Me pueden dar más información?",
-    agata: "Hola, me interesa el modelo Ágata de Privada Ankara. ¿Me pueden dar más información?"
+    general: "Hola, vengo de privadaankara.mx y me gustaría obtener información de Privada Ankara.",
+    onix: "Hola, vengo de privadaankara.mx y me gustaría obtener información del modelo Onix.",
+    onix3p: "Hola, vengo de privadaankara.mx y me gustaría obtener información del modelo Onix 3P.",
+    agata: "Hola, vengo de privadaankara.mx y me gustaría obtener información del modelo Ágata."
   };
 
   function waLink(key) {
